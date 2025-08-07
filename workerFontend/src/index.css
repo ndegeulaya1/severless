@@ -1,0 +1,33 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+@import "tailwindcss";
+
+@theme {
+    --font-popin:"Roboto", sans-serif
+
+
+  }
+
+  .edit-form {
+  background: #4B5563;
+  border: 1px solid #E2E8F0;
+}
+
+input {
+  background: #F8FAFC;
+  border: 1px solid #E2E8F0;
+}
+
+input:focus {
+  border-color: #3B82F6;
+  outline: none;
+}
+
+.submit-btn {
+  background: #3B82F6;
+  color: white;
+}
+
+.submit-btn:hover {
+  background: #2563EB;
+}
